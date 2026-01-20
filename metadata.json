@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NoteBuddy - Class Note Sharing Hub",
+  "description": "A streamlined platform for students to share, organize, and access lecture notes, featuring AI-powered summaries and Q&A to help catch up on missed classes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
